@@ -11,6 +11,6 @@ In fact the arena is a directed weighted graph That is, we must build smart agen
 ## Our solution
 We use several different algorithms to help us solve the problem as detailed below, but among them you can find the Dijkstra algorithm for finding the shortest path between two entities, we use the "value" member and a priority queue to determine the next Pokemon that we want to eat, we use threads for proper management of the game in terms of runtimes when one thread is responsible for general communication with the server and updates, as well as for the graphics and the other moves the agents on the arena.
 
-[Our code package](https://github.com/IdoGuzi/OOP_DWGraph/wiki/The-Pokemons-Game-WIKI/_edit1) 
+[Our code package](https://github.com/IdoGuzi/OOP_DWGraph/wiki/Package) 
 
 
