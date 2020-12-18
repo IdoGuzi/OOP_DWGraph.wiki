@@ -13,4 +13,7 @@ We use several different algorithms to help us solve the problem as detailed bel
 
 [Our code package](https://github.com/IdoGuzi/OOP_DWGraph/wiki/Package) 
 ## To improve the game enter:
-[Coders that want to join the partty](https://github.com/IdoGuzi/OOP_DWGraph/wiki/How-To-Improve--important-classes-and-features)
+[Coders that want to join the party](https://github.com/IdoGuzi/OOP_DWGraph/wiki/How-To-Improve--important-classes-and-features)
+
+## For a detailed explanation watch our JAVA DOC :
+[JAVADOC](https://github.com/IdoGuzi/OOP_DWGraph/wiki/How-To-Improve--important-classes-and-features
