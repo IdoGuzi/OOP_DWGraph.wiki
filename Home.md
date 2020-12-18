@@ -20,4 +20,4 @@ We use several different algorithms to help us solve the problem as detailed bel
 ## For a detailed explanation download our JAVA DOC and open the index.html file:
 [JAVADOC](https://github.com/IdoGuzi/OOP_DWGraph/tree/master/ex3%20java%20doc)
 
-https://github.com/IdoGuzi/OOP_DWGraph/blob/master/pictures/pokemons.jpg
+![](https://github.com/IdoGuzi/OOP_DWGraph/blob/master/pictures/pokemons.jpg)
