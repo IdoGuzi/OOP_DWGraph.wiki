@@ -15,5 +15,5 @@ We use several different algorithms to help us solve the problem as detailed bel
 ## To improve the game enter:
 [Coders that want to join the party](https://github.com/IdoGuzi/OOP_DWGraph/wiki/How-To-Improve--important-classes-and-features)
 
-## For a detailed explanation watch our JAVA DOC :
-[JAVADOC](https://github.com/IdoGuzi/OOP_DWGraph/wiki/How-To-Improve--important-classes-and-features
+## For a detailed explanation download our JAVA DOC and open the index.html file:
+[JAVADOC](https://github.com/IdoGuzi/OOP_DWGraph/tree/master/ex3%20java%20doc)
