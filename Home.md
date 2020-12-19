@@ -23,4 +23,4 @@ We use several different algorithms to help us solve the problem as detailed bel
 ![](https://github.com/IdoGuzi/OOP_DWGraph/blob/master/pictures/pokemons.jpg)
 
 Important Note for TA & programmers users: YOU SHOULD READ OUR FUCTION DOCUMENTATION FOR OPTIMAL UNDERSTANDING
-Watch our results here: ![](https://github.com/IdoGuzi/OOP_DWGraph/wiki/TA:-Our-Grades)
+Watch our results here: [results](https://github.com/IdoGuzi/OOP_DWGraph/wiki/TA:-Our-Grades)
